@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+mini-shell
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
